@@ -1,6 +1,8 @@
-# PPV HLS Stream Resolver
+<div align="center">
+  
+# 📺 PPV HLS Stream Resolver
 
-> 🎬 Node.js resolver for **ppv.s\*\*** live streams with a browser-based event explorer and HLS proxy.
+**🎬 Node.js resolver for **ppv.st** live streams with a browser-based event explorer and HLS proxy.**
 
 [![Node.js](https://img.shields.io/badge/Node.js-18%2B-339933?logo=node.js&logoColor=white)](https://nodejs.org/)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](#disclaimer)
@@ -8,7 +10,9 @@
 
 Fetches stream metadata from the public API, replays the `pooembed /fetch` protobuf handshake, runs the embed WASM decryptor, and proxies HLS playback — all behind a clean, responsive browser UI.
 
-**Based on:** [sharoon7171/ppv-hls-stream-resolver](https://github.com/sharoon7171/ppv-hls-stream-resolver)
+<p><img src="docs/screenshot.png" alt="App screenshot" width="800" /></p>
+
+</div>
 
 ---
 
